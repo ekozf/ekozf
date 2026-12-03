@@ -1,68 +1,28 @@
-# Hi there 👋
+# Hi, I’m Emir Kaan Özver
 
-Welcome to my GitHub!
+I’m a full-stack developer in Belgium. I build web apps, mobile apps, and tools that make everyday work easier.
 
-<br>
-<br>
+[Website](https://emirkaan.be/) · [Blog](https://emirkaan.be/blog)
 
-## Tools and Frameworks I Use
+## Selected projects
 
-All kinds of programs, frameworks, tools, and libraries I use to develop stuff:
+- [Areca CMS](https://github.com/seirai-dev/areca-cms) — An open-source headless CMS for agencies managing multiple client sites. It gives clients a visual editor and lets sites pull approved content at build time.
+- [MyMedSchedule](https://github.com/ekozf/MyMedSchedule) — A medication reminder app built with Expo and React Native that keeps schedules and dose history on the device.
+- [Folder Palette](https://github.com/ekozf/folder-palette) — An Obsidian plugin that adds configurable colors to the file explorer.
 
-<img src="https://github.com/ekozf/ekozf/blob/master/icons/azure_icon.svg" title="Microsoft Azure" alt="Microsoft Azure" width="64" height="64" />&nbsp;
-<img src="https://github.com/ekozf/ekozf/blob/master/icons/bash_icon.svg" title="Linux Bash" alt="Linux Bash" width="64" height="64 "/>&nbsp;
-<img src="https://github.com/ekozf/ekozf/blob/master/icons/docker_icon.svg" title="Docker" alt="Docker" width="64" height="64" />&nbsp;
-<img src="https://github.com/ekozf/ekozf/blob/master/icons/bootstrap_icon.svg" title="Bootstrap" alt="Bootstrap" width="64" height="64" />&nbsp;
-<img src="https://github.com/ekozf/ekozf/blob/master/icons/nodejs_icon.svg" title="NodeJS" alt="NodeJS" width="64" height="64" />&nbsp;
-<img src="https://github.com/ekozf/ekozf/blob/master/icons/electron_icon.svg" title="Electron JS" alt="Electron JS" width="64" height="64" />&nbsp;
-<img src="https://github.com/ekozf/ekozf/blob/master/icons/graphql_icon.svg" title="GraphQL" alt="GraphQL" width="64" height="64" />&nbsp;
-<img src="https://github.com/ekozf/ekozf/blob/master/icons/git_icon.svg" title="Git" alt="Git" width="64" height="64" />&nbsp;
-<img src="https://github.com/ekozf/ekozf/blob/master/icons/github_icon.svg" title="GitHub" alt="GitHub" width="64" height="64" />&nbsp;
-<img src="https://github.com/ekozf/ekozf/blob/master/icons/raspberrypi_icon.svg" title="Raspberry Pi" alt="Raspberry Pi" width="64" height="64" />&nbsp;
-<img src="https://github.com/ekozf/ekozf/blob/master/icons/sqlite_icon.svg" title="SQLite" alt="SQLite" width="64" height="64" />&nbsp;
-<img src="https://github.com/ekozf/ekozf/blob/master/icons/trello_icon.svg" title="Trello" alt="Trello" width="64" height="64" />&nbsp;
-<img src="https://github.com/ekozf/ekozf/blob/master/icons/visualstudio_icon.svg" title="Visual Studio" alt="Visual Studio" width="64" height="64" />&nbsp;
-<img src="https://github.com/ekozf/ekozf/blob/master/icons/vscode_icon.svg" title="Visual Studio Code" alt="Visual Studio Code" width="64" height="64" />&nbsp;
-<br>
+## Stack and tools
 
-And some package managers:
+**Web**<br>
+<img src="./icons/stack/typescript.svg" alt="" width="24" height="24" align="middle" />&nbsp;TypeScript &nbsp; <img src="./icons/stack/react.svg" alt="" width="24" height="24" align="middle" />&nbsp;React &nbsp; <img src="./icons/stack/tanstack.png" alt="" width="24" height="24" align="middle" />&nbsp;TanStack&nbsp;Start &nbsp; <img src="./icons/stack/nextjs.svg" alt="" width="24" height="24" align="middle" />&nbsp;Next.js &nbsp; <img src="./icons/stack/tailwindcss.svg" alt="" width="24" height="24" align="middle" />&nbsp;Tailwind&nbsp;CSS
 
-<img src="https://github.com/ekozf/ekozf/blob/master/icons/npm_icon.svg" title="Node Package Manager" alt="Node Package Manager" width="64" height="64" />&nbsp;
-<img src="https://github.com/ekozf/ekozf/blob/master/icons/nuget_icon.svg" title="Nuget" alt="Nuget" width="64" height="64" />&nbsp;
+**Mobile**<br>
+<img src="./icons/stack/react.svg" alt="" width="24" height="24" align="middle" />&nbsp;React&nbsp;Native &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/stack/expo-dark.svg"><img src="./icons/stack/expo.svg" alt="" width="24" height="24" align="middle" /></picture>&nbsp;Expo
 
-<br>
+**Backend and data**<br>
+<img src="./icons/stack/nodejs.svg" alt="" width="24" height="24" align="middle" />&nbsp;Node.js &nbsp; <img src="./icons/stack/java.svg" alt="" width="24" height="24" align="middle" />&nbsp;Java &nbsp; <img src="./icons/stack/spring.svg" alt="" width="24" height="24" align="middle" />&nbsp;Spring&nbsp;Boot &nbsp; <img src="./icons/stack/csharp.svg" alt="" width="24" height="24" align="middle" />&nbsp;C# &nbsp; <img src="./icons/stack/dot-net.svg" alt="" width="24" height="24" align="middle" />&nbsp;.NET &nbsp; <img src="./icons/stack/postgresql.svg" alt="" width="24" height="24" align="middle" />&nbsp;PostgreSQL &nbsp; <img src="./icons/stack/sqlite.svg" alt="" width="24" height="24" align="middle" />&nbsp;SQLite &nbsp; <img src="./icons/stack/drizzle.svg" alt="" width="24" height="24" align="middle" />&nbsp;Drizzle&nbsp;ORM
 
-## Languages
+**Build and deploy**<br>
+<img src="./icons/stack/pnpm.svg" alt="" width="24" height="24" align="middle" />&nbsp;pnpm &nbsp; <img src="./icons/stack/npm.svg" alt="" width="24" height="24" align="middle" />&nbsp;npm &nbsp; <img src="./icons/stack/docker.svg" alt="" width="24" height="24" align="middle" />&nbsp;Docker&nbsp;/&nbsp;Docker&nbsp;Compose &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/stack/dokploy-dark.svg"><img src="./icons/stack/dokploy.svg" alt="" width="24" height="24" align="middle" /></picture>&nbsp;Dokploy &nbsp; <img src="./icons/stack/cloudflare.svg" alt="" width="24" height="24" align="middle" />&nbsp;Cloudflare
 
-Some of the programming languages that I know and love:
-
-<img src="https://github.com/ekozf/ekozf/blob/master/icons/dotnet_icon.svg" title="dotnet" alt="dotnet" width="64" height="64" />&nbsp;
-<img src="https://github.com/ekozf/ekozf/blob/master/icons/typescript_icon.svg" title="TypeScript" alt="TypeScript" width="64" height="64" />&nbsp;
-<img src="https://github.com/ekozf/ekozf/blob/master/icons/javascript_icon.svg" title="JavaScript" alt="JavaScript" width="64" height="64" />&nbsp;
-<img src="https://github.com/ekozf/ekozf/blob/master/icons/css3_icon.svg" title="CSS" alt="CSS" width="64" height="64" />&nbsp;
-<img src="https://github.com/ekozf/ekozf/blob/master/icons/sass_icon.svg" title="SASS/SCSS" alt="SASS/SCSS" width="64" height="64" />&nbsp;
-<img src="https://github.com/ekozf/ekozf/blob/master/icons/html5_icon.svg" title="HTML" alt="HTML" width="64" height="64" />&nbsp;
-<img src="https://github.com/ekozf/ekozf/blob/master/icons/markdown_icon.svg" title="Markdown" alt="Markdown" width="64" height="64" />&nbsp;
-<img src="https://github.com/ekozf/ekozf/blob/master/icons/python_icon.svg" title="Python" alt="Python" width="64" height="64" />&nbsp;
-<img src="https://github.com/ekozf/ekozf/blob/master/icons/sql_icon.svg" title="SQL" alt="SQL" width="64" height="64" />&nbsp;
-<img src="https://github.com/ekozf/ekozf/blob/master/icons/java_icon.svg" title="Java" alt="Java" width="64" height="64" />&nbsp;
-
-<br>
-
-### Links
-
-- [My Blog](https://emirkaan.be/blog/)
-- [Portfolio](https://emirkaan.be/)
-
-<br>
-
-### Stats
-
-<div style="display: flex; align-items: center;">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img height=200 align="center" src="https://github-readme-stats.vercel.app/api?username=ekozf&show_icons=true&rank_icon=github" />
-  </a>
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img height=400 align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ekozf&layout=donut-vertical" />
-  </a>
-</div>
+**Development**<br>
+<img src="./icons/stack/vitest.svg" alt="" width="24" height="24" align="middle" />&nbsp;Vitest &nbsp; <img src="./icons/stack/playwright.svg" alt="" width="24" height="24" align="middle" />&nbsp;Playwright &nbsp; <img src="./icons/stack/codex.svg" alt="" width="24" height="24" align="middle" />&nbsp;Codex &nbsp; <img src="./icons/stack/claudecode.svg" alt="" width="24" height="24" align="middle" />&nbsp;Claude&nbsp;Code &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="./icons/stack/cursor-dark.svg"><img src="./icons/stack/cursor.svg" alt="" width="24" height="24" align="middle" /></picture>&nbsp;Cursor
